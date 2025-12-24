@@ -1,41 +1,17 @@
-# Prerequisites
-*.d
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Build folders
+Debug/
+Release/
+x64/
+x86/
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
